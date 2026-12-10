@@ -894,8 +894,8 @@ html[data-theme="light"] .fluid-aura-glow::before {
   gap: 22px;
 }
 
-/* Gordon product screenshots */
-.gordon-screenshots {
+/* NotariusX product screenshots */
+.notariusx-screenshots {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 16px;

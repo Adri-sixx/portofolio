@@ -189,7 +189,7 @@
             <h2 class="section-title-grunge">SELECTED STARTUP VENTURE</h2>
           </div>
 
-          <!-- COMPACT FEATURED CARD WITH 2 PHOTO SLOTS -->
+          <!-- COMPACT FEATURED CARD WITH PRODUCT SCREENSHOTS -->
           <article class="featured-compact-card">
             <div>
               <span
@@ -200,53 +200,37 @@
                   display: block;
                   margin-bottom: 6px;
                 "
-                >LEGAL TECHNOLOGY // COMPLIANCE MANAGEMENT</span
+                >BUSINESS SOFTWARE // WORKFLOW AUTOMATION</span
               >
               <h3 class="feature-title-grunge">
-                GORDON — LEGAL COMPLIANCE PLATFORM
+                NOTARIUSX — BUSINESS WORKFLOW AUTOMATION
               </h3>
               <p class="feature-body-text">
-                <strong>Gordon</strong> is a legal technology platform designed
-                to help lawyers and legal teams streamline compliance
-                management. It provides tools to monitor regulatory obligations,
-                track compliance deadlines, organize legal documentation, and
-                identify potential compliance risks. <br /><br />
-                Gordon currently supports four jurisdictions: the United States,
-                the United Kingdom, Australia, and Indonesia, helping legal
-                professionals manage jurisdiction-specific compliance
-                requirements more efficiently.
-                <br /><br />
-                Our goal is to simplify legal compliance workflows, reduce
-                administrative burdens, and allow lawyers to focus on
-                higher-value legal work.
+                <strong>NotariusX</strong> helps small and micro businesses
+                automate everyday workflows through a simple workspace for
+                managing team activity and business receipts. Its WhatsApp
+                webhook connects familiar messaging workflows with a Nuxt
+                application and Supabase powered data, helping teams reduce
+                manual administration and keep operations organized.
               </p>
             </div>
 
-            <!-- Gordon product screenshots -->
-            <div class="gordon-screenshots">
+            <!-- NotariusX product screenshots -->
+            <div class="notariusx-screenshots">
               <div class="photo-slot-glass">
                 <img
-                  id="gordonHomePhoto"
-                  src="gordon-home.png"
-                  alt="Gordon compliance platform home page"
+                  id="notariusxDashboardPhoto"
+                  src="assets/images/notariusx-dashboard.png"
+                  alt="NotariusX business workspace dashboard"
                   class="clickable-photo"
                   style="cursor: zoom-in"
                 />
               </div>
               <div class="photo-slot-glass">
                 <img
-                  id="gordonDashboardPhoto"
-                  src="gordon-dashboard.png"
-                  alt="Gordon compliance workspace dashboard"
-                  class="clickable-photo"
-                  style="cursor: zoom-in"
-                />
-              </div>
-              <div class="photo-slot-glass">
-                <img
-                  id="gordonScannerPhoto"
-                  src="gordon-compliance-scanner.png"
-                  alt="Gordon AI compliance scanner"
+                  id="notariusxMembersPhoto"
+                  src="assets/images/notariusx-workspace.png"
+                  alt="NotariusX workspace members and recent receipts"
                   class="clickable-photo"
                   style="cursor: zoom-in"
                 />
@@ -256,21 +240,19 @@
             <div class="feature-specs-grid">
               <div class="spec-glass-item">
                 <div class="lbl">PLATFORM</div>
-                <div class="val">Legal Compliance</div>
+                <div class="val">Workflow Automation SaaS</div>
               </div>
               <div class="spec-glass-item">
-                <div class="lbl">JURISDICTIONS</div>
-                <div class="val">US, UK, Australia &amp; Indonesia</div>
+                <div class="lbl">FRAMEWORK</div>
+                <div class="val">Nuxt</div>
               </div>
               <div class="spec-glass-item">
-                <div class="lbl">COMPLIANCE TOOLS</div>
-                <div class="val">
-                  Obligations, deadlines &amp; risk tracking
-                </div>
+                <div class="lbl">DATABASE</div>
+                <div class="val">Supabase</div>
               </div>
               <div class="spec-glass-item">
-                <div class="lbl">BUILT FOR</div>
-                <div class="val">Lawyers &amp; legal teams</div>
+                <div class="lbl">INTEGRATION</div>
+                <div class="val">WhatsApp Webhook</div>
               </div>
             </div>
 
@@ -292,10 +274,17 @@
                   color: var(--text-secondary);
                 "
               >
-                Development Status:
-                <strong style="color: var(--accent-red)">In Progress</strong>
+                  Project Status:
+                  <strong style="color: var(--accent-red)">Live SaaS</strong>
               </span>
-              <div style="display: flex; gap: 12px; align-items: center">
+              <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                    align-items: flex-start;
+                  "
+              >
                 <button
                   id="openCaseStudyBtn"
                   class="btn-pill-red"
@@ -303,6 +292,15 @@
                 >
                   Inspect Case Study &rarr;
                 </button>
+                <a
+                  href="https://notariusx.adriaufarachman.workers.dev/"
+                  class="btn-pill-glass"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="font-size: 0.95rem; padding: 10px 18px"
+                >
+                  Visit Live SaaS &nearr;
+                </a>
               </div>
             </div>
           </article>
@@ -435,7 +433,7 @@
               color: var(--text-primary);
             "
           >
-            CASE STUDY // GORDON (LEGAL COMPLIANCE PLATFORM)
+            CASE STUDY // NOTARIUSX (BUSINESS WORKFLOW AUTOMATION)
           </div>
           <button
             id="closeModalBtn"
@@ -447,30 +445,21 @@
         </div>
 
         <div class="modal-body">
-          <div class="gordon-screenshots" style="margin-bottom: 24px">
+          <div class="notariusx-screenshots" style="margin-bottom: 24px">
             <div class="photo-slot-glass" style="height: 220px">
               <img
-                id="gordonModalHomePhoto"
-                src="gordon-home.png"
-                alt="Gordon compliance platform home page"
+                id="notariusxModalDashboardPhoto"
+                src="assets/images/notariusx-dashboard.png"
+                alt="NotariusX business workspace dashboard"
                 class="clickable-photo"
                 style="cursor: zoom-in"
               />
             </div>
             <div class="photo-slot-glass" style="height: 220px">
               <img
-                id="gordonModalDashboardPhoto"
-                src="gordon-dashboard.png"
-                alt="Gordon compliance workspace dashboard"
-                class="clickable-photo"
-                style="cursor: zoom-in"
-              />
-            </div>
-            <div class="photo-slot-glass" style="height: 220px">
-              <img
-                id="gordonModalScannerPhoto"
-                src="gordon-compliance-scanner.png"
-                alt="Gordon AI compliance scanner"
+                id="notariusxModalMembersPhoto"
+                src="assets/images/notariusx-workspace.png"
+                alt="NotariusX workspace members and recent receipts"
                 class="clickable-photo"
                 style="cursor: zoom-in"
               />
@@ -486,18 +475,12 @@
             "
           >
             <div class="spec-glass-item">
-              <div class="lbl">COMPLIANCE MANAGEMENT</div>
-              <div class="val" style="color: var(--accent-red)">
-                Obligations &amp; deadlines
-              </div>
+              <div class="lbl">TECH STACK</div>
+              <div class="val">Nuxt &amp; Supabase</div>
             </div>
             <div class="spec-glass-item">
-              <div class="lbl">SUPPORTED JURISDICTIONS</div>
-              <div class="val">US, UK, Australia &amp; Indonesia</div>
-            </div>
-            <div class="spec-glass-item">
-              <div class="lbl">WORKFLOW GOAL</div>
-              <div class="val">Less admin, higher value legal work</div>
+              <div class="lbl">WHATSAPP INTEGRATION</div>
+              <div class="val">Webhook automation</div>
             </div>
           </div>
 
@@ -509,7 +492,7 @@
               margin-bottom: 12px;
             "
           >
-            ABOUT GORDON
+            ABOUT NOTARIUSX
           </h3>
           <p
             style="
@@ -520,18 +503,12 @@
               margin-bottom: 24px;
             "
           >
-            <strong>Gordon</strong> is a legal technology platform designed to
-            help lawyers and legal teams streamline compliance management. It
-            provides tools to monitor regulatory obligations, track compliance
-            deadlines, organize legal documentation, and identify potential
-            compliance risks.<br /><br />
-            Gordon currently supports four jurisdictions: the United States, the
-            United Kingdom, Australia, and Indonesia, helping legal
-            professionals manage jurisdiction-specific compliance requirements
-            more efficiently.<br /><br />
-            Our goal is to simplify legal compliance workflows, reduce
-            administrative burdens, and allow lawyers to focus on higher-value
-            legal work.
+            <strong>NotariusX</strong> helps small and micro businesses automate
+            everyday workflows through a simple workspace for managing team
+            activity and business receipts. Its WhatsApp webhook connects
+            familiar messaging workflows with a Nuxt application and Supabase
+            powered data, helping teams reduce manual administration and keep
+            operations organized.
           </p>
 
           <div
